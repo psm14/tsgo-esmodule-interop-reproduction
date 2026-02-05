@@ -1,0 +1,13 @@
+{
+  "name": "tsgo-esmodule-interop-repro",
+  "version": "1.0.0",
+  "description": "Reproduction: tsgo doesn't respect esModuleInterop implying allowSyntheticDefaultImports",
+  "scripts": {
+    "build:tsc": "tsc --noEmit",
+    "build:tsgo": "tsgo --noEmit"
+  },
+  "devDependencies": {
+    "@typescript/native-preview": "7.0.0-dev.20260205.1",
+    "typescript": "5.9.3"
+  }
+}
